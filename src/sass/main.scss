@@ -1,0 +1,7 @@
+@import "abstracts/variables";
+
+// Import Bootstrap
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+// Import DUGO Theme (aggregates typography, components, and layouts)
+@import "theme";

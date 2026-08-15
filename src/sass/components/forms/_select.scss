@@ -1,0 +1,161 @@
+// DUGO Custom Dropdown Select Widget Component using Tom Select
+// Styles and customizes Tom Select wrapper controls, dropdown menus, and list options
+
+@import "../../../../node_modules/tom-select/src/scss/tom-select.bootstrap5";
+
+// 1. Standard Control Wrapper (.form-select)
+.ts-wrapper.form-select {
+  padding: 0 !important;
+  background-color: #fff !important;
+  background-image: none !important; // Remove duplicate native Bootstrap SVG background arrow
+  border: 1px solid #dee2e6 !important;
+  border-radius: 0.75rem !important; // Matches standard DUGO form fields (.form-control)
+  transition:
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out !important;
+  cursor: pointer;
+
+  .ts-control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.475rem 0.75rem !important;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #4a4545;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    cursor: pointer;
+
+    &::after {
+      content: "\f078" !important;
+      font-family: "Font Awesome 6 Free" !important;
+      font-weight: 900 !important;
+      font-size: 0.75rem !important;
+      color: #9ca3af !important;
+      border: none !important;
+      width: auto !important;
+      height: auto !important;
+      margin: 0 !important;
+      transition: transform 0.2s ease !important;
+    }
+  }
+
+  &:hover {
+    border-color: #cbd5e1 !important;
+  }
+
+  &.focus {
+    border-color: $primary !important;
+    box-shadow: 0 0 0 0.25rem rgba($primary, 0.15) !important;
+  }
+
+  &.open {
+    .ts-control::after {
+      transform: rotate(180deg);
+    }
+  }
+}
+
+// 2. Small Control Wrapper (.form-select-sm - e.g. inside table rows)
+.ts-wrapper.form-select-sm {
+  padding: 0 !important;
+  background-color: #fff !important;
+  background-image: none !important; // Remove duplicate native Bootstrap SVG background arrow
+  border: 1px solid #dee2e6 !important;
+  border-radius: 0.5rem !important;
+  transition:
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out !important;
+  cursor: pointer;
+
+  .ts-control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.35rem 0.65rem !important;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: #4a4545;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    cursor: pointer;
+
+    &::after {
+      content: "\f078" !important;
+      font-family: "Font Awesome 6 Free" !important;
+      font-weight: 900 !important;
+      font-size: 0.75rem !important;
+      color: #9ca3af !important;
+      border: none !important;
+      width: auto !important;
+      height: auto !important;
+      margin: 0 !important;
+      transition: transform 0.2s ease !important;
+    }
+  }
+
+  &:hover {
+    border-color: #cbd5e1 !important;
+  }
+
+  &.focus {
+    border-color: $primary !important;
+    box-shadow: 0 0 0 0.25rem rgba($primary, 0.15) !important;
+  }
+
+  &.open {
+    .ts-control::after {
+      transform: rotate(180deg);
+    }
+  }
+
+  // Capsule (pill) styling helper
+  &.rounded-pill {
+    border-radius: 50rem !important;
+    .ts-control {
+      padding-left: 1rem !important;
+      padding-right: 1rem !important;
+    }
+  }
+}
+
+// 3. Dropdown popup menu overrides (appended to body)
+.ts-dropdown {
+  background-color: #fff !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+  z-index: 2000 !important;
+  padding: 0.25rem !important;
+  margin-top: 4px !important;
+
+  // Option list item overrides
+  .option {
+    padding: 0.55rem 0.75rem !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    color: #4a4545 !important;
+    border-radius: 0.5rem !important;
+    cursor: pointer !important;
+    transition: all 0.1s ease !important;
+    margin-bottom: 2px !important;
+
+    &:last-child {
+      margin-bottom: 0 !important;
+    }
+
+    &:hover,
+    &.active {
+      background-color: rgba($primary, 0.08) !important;
+      color: $primary !important;
+    }
+
+    &.selected {
+      background-color: $primary !important;
+      color: #fff !important;
+    }
+  }
+}

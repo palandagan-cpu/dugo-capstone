@@ -1,0 +1,43 @@
+// Dashboard Grid Layout Orchestrator
+// Contains wrapper flex grids, responsive main containers, and standard helper classes
+
+.dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fafafa;
+}
+
+.dashboard-content-wrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dashboard-main {
+  padding: 2rem;
+  flex-grow: 1;
+  
+  @media (max-width: 767.98px) {
+    padding: 1rem;
+  }
+}
+
+// Sticky Dashboard Column Helper
+.sticky-sidebar-top {
+  position: sticky;
+  top: 1.5rem;
+  z-index: 1;
+}
+
+// General Dashboard Page Section Label
+.dashboard-section-title {
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #6b7280; // text-muted
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+

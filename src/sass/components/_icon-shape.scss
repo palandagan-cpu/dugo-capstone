@@ -1,0 +1,48 @@
+// DUGO Icon Shape Component
+// Standardized icon containers based on template info-areas
+
+.icon-shape {
+  width: 48px;
+  height: 48px;
+  background-position: center;
+  border-radius: $border-radius-lg;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  i {
+    color: $white;
+    font-size: 1rem;
+  }
+}
+
+.icon-xs {
+  width: 24px;
+  height: 24px;
+  i { font-size: 0.5rem; }
+}
+
+.icon-sm {
+  width: 32px;
+  height: 32px;
+  i { font-size: 0.65rem; }
+}
+
+.icon-md {
+  width: 48px;
+  height: 48px;
+  i { font-size: 1rem; }
+}
+
+.icon-lg {
+  width: 64px;
+  height: 64px;
+  i { font-size: 1.25rem; }
+}
+
+.icon-xl {
+  width: 80px;
+  height: 80px;
+  border-radius: $border-radius-lg;
+  i { font-size: 1.6rem; }
+}

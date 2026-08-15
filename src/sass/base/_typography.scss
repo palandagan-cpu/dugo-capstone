@@ -1,0 +1,136 @@
+// Base typography rules
+// Sourced & adapted from soft-ui-dashboard/_typography.scss
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: $font-family-base;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: $body-color;
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.6;
+}
+
+a {
+  color: $primary;
+  text-decoration: none;
+  transition: color 0.15s ease-in-out;
+
+  &:hover {
+    color: $primary-hover;
+  }
+}
+
+// Comprehensive Text Sizing Utilities
+.text-xxs {
+  font-size: 0.65rem !important;
+}
+
+.text-xs {
+  font-size: 0.75rem !important;
+}
+
+.text-sm {
+  font-size: 0.875rem !important;
+}
+
+.text-lg {
+  font-size: 1.125rem !important;
+}
+
+// Comprehensive Font Weight Utilities
+.text-lighter {
+  font-weight: 200 !important;
+}
+
+.text-light {
+  font-weight: 300 !important;
+}
+
+.text-normal {
+  font-weight: 400 !important;
+}
+
+.text-bold {
+  font-weight: 700 !important;
+}
+
+.text-bolder {
+  font-weight: 800 !important;
+}
+
+// Font Weight Alias Helpers
+.font-weight-lighter {
+  font-weight: 200 !important;
+}
+
+.font-weight-light {
+  font-weight: 300 !important;
+}
+
+.font-weight-normal {
+  font-weight: 400 !important;
+}
+
+.font-weight-bold {
+  font-weight: 700 !important;
+}
+
+.font-weight-bolder {
+  font-weight: 800 !important;
+}
+
+// Soft UI Gradient Text Utilities
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  z-index: 1;
+
+  &.text-primary {
+    background-image: linear-gradient(310deg, #7928CA, #FF0080);
+  }
+  &.text-info {
+    background-image: linear-gradient(310deg, #21D4FD, #B721FF);
+  }
+  &.text-success {
+    background-image: linear-gradient(310deg, #17AD37, #98EC2D);
+  }
+  &.text-warning {
+    background-image: linear-gradient(310deg, #F53939, #FBCF33);
+  }
+  &.text-danger {
+    background-image: linear-gradient(310deg, #ea0606, #ff667c);
+  }
+  &.text-dark {
+    background-image: linear-gradient(310deg, #141727, #3a416f);
+  }
+}
+
+// Letter Spacing helpers
+.letter-wider {
+  letter-spacing: 0.05em;
+}
+
+.letter-normal {
+  letter-spacing: normal;
+}
+
+.letter-tighter {
+  letter-spacing: -0.05em;
+}
+
+// Fixed-width wrapper for email/text columns to prevent table overflow
+.email-col-truncate {
+  max-width: 170px;
+  display: inline-block;
+  vertical-align: middle;
+}
+

@@ -1,0 +1,30 @@
+// DUGO Custom Profile and Settings Forms
+// Standardizes aligned sections, legal details, and verified input parameters
+
+.settings-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #eaeaea;
+  
+  .section-title-col {
+    margin-bottom: 1rem;
+    
+    @media (min-width: 768px) {
+      margin-bottom: 0;
+      padding-right: 1.5rem;
+    }
+  }
+  
+  .section-title {
+    font-weight: 700;
+    color: $dark;
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .section-desc {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 0;
+  }
+}

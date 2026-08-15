@@ -1,0 +1,34 @@
+// DUGO Hero Card Component
+// Gradient background styling, custom dimensions, and typography overrides
+
+.card-hero {
+  background: linear-gradient(135deg, darken($primary, 10%) 0%, $primary 100%);
+  color: $white;
+  border: none;
+  border-radius: $border-radius-lg;
+  padding: 1.75rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: $box-shadow;
+  
+  .card-hero-subtitle {
+    color: rgba($white, 0.75);
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+  }
+  
+  .card-hero-title {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: $white;
+    margin-bottom: 0.75rem;
+  }
+  
+  .card-hero-body {
+    max-width: 450px;
+    font-size: 0.9rem;
+    color: rgba($white, 0.9);
+    margin-bottom: 1.5rem;
+  }
+}

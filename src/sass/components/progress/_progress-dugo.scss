@@ -1,0 +1,34 @@
+// DUGO Custom Progress Indicators
+// Custom dimensions, pill-shape classes, and color mapping overlays for blood inventory levels
+
+.progress-dugo {
+  height: 8px;
+  border-radius: 4px;
+  overflow: visible;
+  
+  .progress-bar {
+    border-radius: 4px;
+    background-color: $primary;
+  }
+  
+  &.progress-sm {
+    height: 6px;
+    border-radius: 3px;
+    
+    .progress-bar {
+      border-radius: 3px;
+    }
+  }
+}
+
+.progress-bar-dugo {
+  &.status-ok {
+    background-color: $status-ok-text;
+  }
+  &.status-low {
+    background-color: $status-low-text;
+  }
+  &.status-critical {
+    background-color: $status-critical-text;
+  }
+}

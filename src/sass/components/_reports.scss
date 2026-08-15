@@ -1,0 +1,79 @@
+// ── Reporting Design Tokens ───────────────────────────────────
+$report-panel-bg:          #fffafa !default; // Warm Red Cross tint
+$report-panel-border:      #f0dfdf !default;
+$report-text-color:        #271f1f !default;
+$report-print-border:      #e8d8d8 !default;
+$report-border-radius:     $border-radius-lg !default; // Inherits from design tokens scale
+
+// DUGO Custom Reporting & Printing Extensions
+.report-shell {
+  color: $report-text-color;
+}
+
+.report-filter-panel {
+  background: $report-panel-bg;
+  border: 1px solid $report-panel-border;
+  border-radius: $report-border-radius;
+}
+
+.report-print-header {
+  display: none;
+}
+
+.report-count-strip {
+  .badge {
+    font-weight: 600;
+  }
+}
+
+.report-table {
+  td, th {
+    vertical-align: middle;
+  }
+}
+
+.report-chart-container {
+  height: 260px;
+}
+
+// Print Media Optimization Rules
+@media print {
+  .dashboard-sidebar,
+  .dashboard-header,
+  .report-actions,
+  .report-filters,
+  .report-tabs,
+  .tab-content > .tab-pane:not(.active),
+  .pagination,
+  .btn,
+  .fc-header-toolbar {
+    display: none !important;
+  }
+  
+  .dashboard-content-wrapper,
+  .dashboard-main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+  
+  .report-print-header {
+    display: block !important;
+    margin-bottom: 1rem;
+  }
+  
+  .tab-pane {
+    display: block !important;
+    opacity: 1 !important;
+  }
+  
+  body {
+    background: $report-panel-bg !important;
+  }
+  
+  .card,
+  .report-filter-panel {
+    box-shadow: none !important;
+    border-color: $report-print-border !important;
+  }
+}

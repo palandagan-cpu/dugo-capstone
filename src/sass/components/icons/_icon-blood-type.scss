@@ -1,0 +1,26 @@
+// DUGO Verified Blood Droplet Icons
+// Circle containers displaying status-rich hues for inventory lists
+
+.blood-type-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+  
+  &.status-ok {
+    background-color: $status-ok-bg;
+    color: $status-ok-text;
+  }
+  &.status-low {
+    background-color: $status-low-bg;
+    color: $status-low-text;
+  }
+  &.status-critical {
+    background-color: $status-critical-bg;
+    color: $status-critical-text;
+  }
+}

@@ -1,0 +1,91 @@
+// DUGO Custom Document Card Component
+// Standardizes the display of uploaded documents with consistent padding, borders, shadows, and layouts.
+
+.card-document {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background-color: $white;
+  border: 1px solid #e5dfdf;
+  border-radius: $border-radius-lg;
+  box-shadow: $box-shadow-sm;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: rgba($primary, 0.25);
+    box-shadow: $box-shadow;
+  }
+
+  .document-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    background-color: rgba($secondary, 0.05);
+    color: $secondary;
+    border: 1px solid #e5dfdf;
+    border-radius: $border-radius;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+
+    i {
+      font-size: 1.2rem;
+    }
+  }
+
+  &:hover .document-icon-wrapper {
+    background-color: rgba($primary, 0.05);
+    color: $primary;
+    border-color: rgba($primary, 0.15);
+  }
+
+  .document-info {
+    margin-left: 1rem;
+    flex-grow: 1;
+    min-width: 0;
+
+    .document-name {
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: $dark;
+      margin-bottom: 0.25rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .document-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      
+      .badge-soft {
+        font-size: 0.625rem;
+        padding: 0.1rem 0.35rem;
+      }
+    }
+  }
+
+  .document-action {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: $light;
+    color: $secondary;
+    border: 1px solid #e5dfdf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: $primary;
+      color: $white;
+      border-color: $primary;
+    }
+  }
+}

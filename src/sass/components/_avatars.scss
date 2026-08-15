@@ -1,0 +1,56 @@
+// DUGO Avatars Component
+// Standardized donor/user avatar components
+
+.avatar {
+  color: $white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  border-radius: 50%;
+  height: 48px;
+  width: 48px;
+  transition: all .2s ease-in-out;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+  }
+}
+
+.avatar-xs {
+  width: 24px;
+  height: 24px;
+  font-size: 0.75rem;
+}
+
+.avatar-sm {
+  width: 36px;
+  height: 36px;
+  font-size: 0.875rem;
+}
+
+.avatar-md {
+  width: 48px;
+  height: 48px;
+  font-size: 1rem;
+}
+
+.avatar-lg {
+  width: 58px;
+  height: 58px;
+  font-size: 1.25rem;
+}
+
+.avatar-xl {
+  width: 74px;
+  height: 74px;
+  font-size: 1.5rem;
+}
+
+.avatar-xxl {
+  width: 110px;
+  height: 110px;
+  font-size: 2rem;
+}

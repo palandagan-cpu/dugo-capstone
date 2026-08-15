@@ -1,0 +1,27 @@
+// DUGO Status Badge Component
+// Highly visible status badge styles with distinct warm-colored backgrounds
+
+.status-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: $border-radius-pill;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  min-width: 72px;
+  text-align: center;
+  display: inline-block;
+  
+  &.status-ok {
+    background-color: $status-ok-bg;
+    color: $status-ok-text;
+  }
+  &.status-low {
+    background-color: $status-low-bg;
+    color: $status-low-text;
+  }
+  &.status-critical {
+    background-color: $status-critical-bg;
+    color: $status-critical-text;
+  }
+}

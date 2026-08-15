@@ -1,0 +1,68 @@
+// DUGO Suggested Card Component
+// Styling for dashboard personalized suggestions with transparent backgrounds
+
+.card-suggested {
+  border: none;
+  border-radius: $border-radius-lg;
+  box-shadow: $box-shadow-sm;
+  padding: 1.5rem;
+  background-color: $white;
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba($primary, 0.02);
+    pointer-events: none;
+  }
+  
+  .suggested-tag {
+    color: $primary;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+  
+  .suggested-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: $body-color;
+    margin-bottom: 0.125rem;
+  }
+  
+  .suggested-subtitle {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin-bottom: 1rem;
+  }
+  
+  .suggested-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .suggested-detail-item {
+    font-size: 0.75rem;
+    color: $body-color;
+    display: flex;
+    align-items: start;
+    
+    i {
+      width: 14px;
+      text-align: center;
+      margin-right: 0.5rem;
+      margin-top: 0.125rem;
+      color: #6b7280;
+    }
+  }
+}

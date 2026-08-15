@@ -1,0 +1,52 @@
+// Timeline Activity Component
+// Self-contained visual step progress feeds
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  margin: 1rem 0;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 0;
+    width: 2px;
+    background-color: #f3f4f6;
+  }
+  
+  .timeline-item {
+    position: relative;
+    margin-bottom: 1.5rem;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+    
+    &::before {
+      content: '';
+      position: absolute;
+      left: -2rem;
+      top: 6px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: $primary;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 1px #eaeaea;
+      z-index: 1;
+    }
+    
+    .timeline-title {
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 0.25rem;
+    }
+    
+    .timeline-date {
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+  }
+}

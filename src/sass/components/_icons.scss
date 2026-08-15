@@ -1,0 +1,10 @@
+// DUGO Icon Component
+// Standardizes font alignments for Font Awesome icon structures
+
+.fa, .fas, .far, .fal, .fad, .fab, .fa-solid, .fa-regular {
+  display: inline-block;
+  line-height: 1;
+}
+
+// Icon Variants
+@import 'icons/icon-blood-type';

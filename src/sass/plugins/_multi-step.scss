@@ -1,0 +1,105 @@
+.multisteps-form__progress {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+}
+
+.multisteps-form__progress-btn {
+  position: relative;
+  padding-top: 24px;
+  color: $input-border-color;
+  text-indent: -9999px;
+  border: none;
+  background-color: transparent;
+  outline: none !important;
+  cursor: pointer;
+  transition: all 0.3s $ease-out-quint;
+
+  span {
+    color: $secondary;
+    font-weight: 500;
+    font-size: 0.85rem;
+    transition: all 0.3s $ease-out-quint;
+  }
+}
+
+@media (min-width: 500px) {
+  .multisteps-form__progress-btn {
+    text-indent: 0;
+  }
+}
+
+.multisteps-form__progress-btn:before {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  width: 14px;
+  height: 14px;
+  content: "";
+  transform: translateX(-50%);
+  transition: all 0.3s $ease-out-quint;
+  border: 2px solid currentColor;
+  border-radius: $border-radius-pill;
+  background-color: $body-bg;
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+.multisteps-form__progress-btn:after {
+  position: absolute;
+  top: 6px;
+  left: calc(-50% - 14px / 2);
+  display: block;
+  width: 100%;
+  height: 2px;
+  content: "";
+  background-color: currentColor;
+  z-index: 1;
+  transition: all 0.3s $ease-out-quint;
+}
+
+.multisteps-form__progress-btn:first-child:after {
+  display: none;
+}
+
+.multisteps-form__progress-btn.js-active {
+  color: $primary;
+  span {
+    color: $primary;
+    font-weight: 700;
+  }
+}
+
+.multisteps-form__progress-btn.js-active:before {
+  transform: translateX(-50%) scale(1.3);
+  background-color: currentColor;
+}
+
+.multisteps-form__form {
+  position: relative;
+}
+
+.multisteps-form__panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.multisteps-form__panel.js-active {
+  height: auto;
+  opacity: 1;
+  visibility: visible;
+}
+
+.multisteps-form__panel[data-animation="scaleIn"] {
+  transform: scale(0.95);
+  transition: all 0.4s $ease-out-quint;
+}
+
+.multisteps-form__panel[data-animation="scaleIn"].js-active {
+  transform: scale(1);
+}

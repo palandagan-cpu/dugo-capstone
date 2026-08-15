@@ -1,0 +1,42 @@
+// DUGO Button Component
+// Custom button styling and hover/active state transitions
+
+.btn {
+  font-weight: 600;
+  transition:
+    transform 0.4s $ease-out-expo,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.4s $ease-out-expo;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  &:active {
+    transform: scale(0.96);
+  }
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: $primary;
+  border-color: $primary;
+
+  &:hover,
+  &:focus {
+    color: #fff;
+    background-color: $primary-hover;
+    border-color: $primary-hover;
+    box-shadow: 0 4px 12px rgba($primary, 0.2);
+  }
+}
+
+// Button Variants
+@import "buttons/button-circle";
+@import "buttons/button-wizard";

@@ -1,0 +1,65 @@
+// DUGO Custom Digital ID Card Component
+// Formats the verification stamp, digital details display, and QR image alignment
+
+.card-digital-id {
+  text-align: center;
+  
+  .digital-id-title {
+    font-weight: 700;
+    color: $dark;
+    margin-bottom: 0.125rem;
+  }
+  
+  .digital-id-subtitle {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 1.5rem;
+  }
+  
+  .qr-code-img {
+    max-width: 180px;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid #eaeaea;
+    padding: 0.5rem;
+    background-color: $white;
+    margin-bottom: 1rem;
+  }
+  
+  .digital-id-details {
+    text-align: left;
+    background-color: #f8f9fa; // bg-light
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      font-size: 0.85rem;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    
+    .detail-label {
+      color: #6b7280;
+    }
+    
+    .detail-value {
+      font-weight: 600;
+      
+      &.status-active {
+        color: $success;
+      }
+      
+      &.blood-type {
+        font-weight: 700;
+        color: $danger;
+      }
+    }
+  }
+}

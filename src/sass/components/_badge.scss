@@ -1,0 +1,13 @@
+// DUGO Badge Component
+// Overrides native Bootstrap badges with defaults
+
+.badge {
+  font-weight: 600;
+  line-height: 1;
+  border-radius: $border-radius-sm;
+}
+
+// Badge Variants
+@import 'badges/badge-status';
+@import 'badges/badge-dot';
+@import 'badges/badge-soft';

@@ -1,0 +1,37 @@
+// Standardized Badge Dot Component
+// Adapted from badges/_badge-dot.scss
+
+.badge-dot {
+  padding-left: 0;
+  padding-right: 0;
+  background: transparent;
+  font-weight: 400;
+  font-size: 0.875rem;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+
+  i {
+    display: inline-block;
+    vertical-align: middle;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 0.35rem;
+    flex-shrink: 0;
+  }
+
+  &.badge-md {
+    i {
+      width: 10px;
+      height: 10px;
+    }
+  }
+
+  &.badge-lg {
+    i {
+      width: 12px;
+      height: 12px;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+// ==========================================
+// CUSTOM Z-INDEX UTILITIES (Tailwind-style)
+// ==========================================
+// Extends Bootstrap's `z-*` class with custom values.
+
+$utilities: map-merge(
+  $utilities,
+  (
+    "z-index-extended": (
+      property: z-index,
+      class: z,
+      values: (
+        "2": 2,
+        "10": 10,
+        "20": 20,
+        "30": 30,
+        "40": 40,
+        "50": 50,
+        "100": 100,
+        "1000": 1000,
+        "1050": 1050,
+        "1080": 1080,
+        "1100": 1100
+      )
+    )
+  )
+);

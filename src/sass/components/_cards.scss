@@ -1,0 +1,39 @@
+// DUGO Card Component
+// Standardizes native Bootstrap cards with flat shadows, borders, and margins
+
+.card {
+  box-shadow: $box-shadow;
+  border: none;
+  border-radius: $border-radius-lg;
+  background-color: $white;
+  transition: all 0.2s ease;
+  
+  .card-header {
+    padding: 1.25rem 1.5rem 0;
+    background-color: transparent;
+    border-bottom: none;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  .card-footer {
+    padding: 0 1.5rem 1.5rem;
+    background-color: transparent;
+    border-top: none;
+  }
+}
+
+// Card Variants
+@import 'cards/card-hero';
+@import 'cards/card-stat';
+@import 'cards/card-event';
+@import 'cards/card-suggested';
+@import 'cards/card-eligibility';
+@import 'cards/card-questionnaire';
+@import 'cards/card-appointment';
+@import 'cards/card-digital-id';
+@import 'cards/card-dashed';
+@import 'cards/card-document';
+

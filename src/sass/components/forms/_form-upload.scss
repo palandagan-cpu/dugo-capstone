@@ -1,0 +1,128 @@
+// DUGO Custom File Upload Component
+// Manages drag-and-drop file styling, uploaded bundle items, and status warnings
+
+
+.upload-dropzone {
+  background-color: $white;
+  border: 2px dashed #dee2e6 !important;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  height: 100%;
+  
+  .dropzone-icon {
+    font-size: 1.5rem;
+    color: $danger;
+    margin-bottom: 0.5rem;
+  }
+  
+  .dropzone-title {
+    font-weight: 700;
+    color: $dark;
+    margin-bottom: 0.25rem;
+  }
+  
+  .dropzone-desc {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+  }
+  
+  .dropzone-action {
+    font-weight: 600;
+    color: $danger;
+    font-size: 0.85rem;
+  }
+  
+  &:hover {
+    border-color: $danger !important;
+    background-color: rgba($danger, 0.02);
+  }
+}
+
+.file-item {
+  border: 1px solid #f3f4f6;
+  border-radius: 0.75rem;
+  background-color: #f8f9fa;
+  margin-bottom: 1rem;
+  box-shadow: none;
+  
+  .file-item-body {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+  }
+  
+  .file-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fee2e2;
+    color: $danger;
+    margin-right: 0.75rem;
+    margin-left: 0.25rem;
+    flex-shrink: 0;
+  }
+  
+  .file-info {
+    flex-grow: 1;
+    min-width: 0;
+    
+    .file-name {
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    .file-meta {
+      font-size: 0.75rem;
+      color: #6b7280;
+    }
+  }
+  
+  .file-actions {
+    display: flex;
+    gap: 0.25rem;
+    margin-right: 0.25rem;
+    
+    .btn-file-action {
+      padding: 0.25rem;
+      color: $dark;
+      background-color: transparent;
+      border: none;
+      transition: color 0.15s ease;
+      
+      i {
+        font-size: 0.9rem;
+      }
+      
+      &:hover {
+        color: $danger;
+      }
+    }
+  }
+}
+
+.alert-subtle-danger {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  background-color: #fef2f2;
+  color: #6b7280;
+  font-size: 0.85rem;
+  
+  i {
+    color: $danger;
+    margin-right: 0.5rem;
+    font-size: 1rem;
+  }
+}

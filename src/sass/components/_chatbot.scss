@@ -1,0 +1,187 @@
+// Chatbot — minimal custom styles (positioning, animations, bubbles)
+// Layout/spacing/colors handled by Bootstrap utilities in chatbot.php
+
+.chatbot-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 1050;
+}
+
+.chatbot-toggle {
+  width: 56px;
+  height: 56px;
+  font-size: 1.5rem;
+}
+
+.chatbot-window {
+  position: fixed;
+  bottom: 5.5rem;
+  right: 1.5rem;
+  width: 380px;
+  height: 580px;
+  max-height: calc(100vh - 8rem);
+  background-color: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease-out;
+
+  &.show {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+}
+
+.chatbot-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 0.25rem;
+}
+
+// Message bubbles
+.chatbot-msg-bubble {
+  max-width: 85%;
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  &.bot {
+    background-color: #f7eded;
+    color: #3d3536;
+    border-top-left-radius: 0.25rem;
+
+    strong {
+      font-weight: 600;
+      color: #2b2021;
+    }
+  }
+
+  &.user {
+    background-color: $primary;
+    color: #fff;
+    border-top-right-radius: 0.25rem;
+  }
+}
+
+// Markdown renderer output
+.chatbot-para {
+  margin-bottom: 0.35rem;
+}
+
+.chatbot-list {
+  margin: 0.35rem 0;
+  padding-left: 1.1rem;
+
+  li {
+    margin-bottom: 0.2rem;
+    line-height: 1.45;
+  }
+}
+
+// Suggestion toggle — dashed border, collapse transition
+.chatbot-suggest-toggle {
+  background: none;
+  border: 1px dashed #d6cdd0;
+  border-radius: 50rem;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #8a7e80;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 0.35rem;
+
+  &:hover {
+    border-color: rgba($primary, 0.4);
+    color: $primary;
+  }
+
+  &.d-none {
+    display: none;
+  }
+}
+
+// Suggestions collapse transition
+#chatbotSuggestionsWrap {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 200px;
+  opacity: 1;
+
+  &.collapsed {
+    max-height: 0;
+    opacity: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+}
+
+// Send button hover
+.chatbot-send-btn:hover {
+  transform: scale(1.05);
+}
+
+// Textarea
+.chatbot-input {
+  resize: none;
+  max-height: 5rem;
+  line-height: 1.4;
+  outline: none;
+  box-shadow: none;
+
+  &:focus {
+    outline: none;
+    box-shadow: none;
+  }
+}
+
+// Typing indicator
+.chatbot-typing-dots {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  padding: 2px 0;
+
+  span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #9a8e90;
+    display: inline-block;
+    animation: chatbotTyping 1.2s infinite ease-in-out;
+
+    &:nth-child(2) { animation-delay: 0.15s; }
+    &:nth-child(3) { animation-delay: 0.3s; }
+  }
+}
+
+@keyframes chatbotTyping {
+  0%, 60%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+// Mobile responsive
+@media (max-width: 480px) {
+  .chatbot-window {
+    bottom: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+}

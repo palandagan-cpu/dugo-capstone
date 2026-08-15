@@ -1,0 +1,14 @@
+// DUGO Custom Questionnaire Card Component
+// Formats the main wizard card with specialized responsiveness, maximum width, and padding limits
+
+.card-questionnaire {
+  max-width: 800px;
+  border-radius: 1rem; // Custom questionnaire corner smoothness
+  padding: 3rem;
+  margin-left: auto;
+  margin-right: auto;
+  
+  @media (max-width: 767.98px) {
+    padding: 1.5rem;
+  }
+}

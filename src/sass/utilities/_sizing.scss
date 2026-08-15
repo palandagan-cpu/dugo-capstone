@@ -1,0 +1,241 @@
+// ==========================================
+// CUSTOM SIZING UTILITIES (Tailwind-style)
+// ==========================================
+// Extends Bootstrap's w-*, h-*, max-w-*, min-h-*
+// classes with three scales:
+//
+//   1. Fixed pixel scale   — w-40, h-64, max-w-480 …
+//   2. Percentage scale    — w-25, h-50, max-w-75 …
+//   3. Keyword scale       — w-full, h-screen, w-fit …
+
+$utilities: map-merge(
+    $utilities,
+    (
+        // ── Width ────────────────────────────────
+        "width-extended": (
+                property: width,
+                class: w,
+                values: (
+                    // 1. Fixed pixel scale
+                    "10": 10px,
+                    "12": 12px,
+                    "16": 16px,
+                    "20": 20px,
+                    "24": 24px,
+                    "32": 32px,
+                    "40": 40px,
+                    "48": 48px,
+                    "52": 52px,
+                    "56": 56px,
+                    "64": 64px,
+                    "72": 280px,
+                    // sidebar
+                    "80": 320px,
+                    "96": 384px,
+                    "36": 36px,
+                    "400": 400px,
+
+                    // 2. Percentage scale
+                    "25": 25%,
+                    "50": 50%,
+                    "75": 75%,
+                    "100": 100%,
+
+                    // 3. Keyword scale
+                    "auto": auto,
+                    "full": 100%,
+                    "screen": 100vw,
+                    "min": min-content,
+                    "max": max-content,
+                    "fit": fit-content,
+                ),
+            ),
+
+        // ── Height ───────────────────────────────
+        "height-extended": (
+                property: height,
+                class: h,
+                responsive: true,
+                values: (
+                    // 1. Fixed pixel scale
+                    "10": 10px,
+                    "12": 12px,
+                    "16": 16px,
+                    "20": 20px,
+                    "24": 24px,
+                    "32": 32px,
+                    "40": 40px,
+                    "48": 48px,
+                    "52": 52px,
+                    "56": 56px,
+                    "64": 64px,
+                    "80": 320px,
+                    "96": 384px,
+                    "36": 36px,
+                    "210": 210px,
+                    "220": 220px,
+                    "250": 250px,
+                    "320": 320px,
+                    "420": 420px,
+
+                    // 2. Percentage scale
+                    "25": 25%,
+                    "50": 50%,
+                    "75": 75%,
+                    "100": 100%,
+
+                    // 3. Keyword scale
+                    "auto": auto,
+                    "full": 100%,
+                    "screen": 100vh,
+                    "min": min-content,
+                    "max": max-content,
+                    "fit": fit-content,
+                    "viewport-card": calc(100vh - 200px),
+                ),
+            ),
+
+        // ── Max-Width ────────────────────────────
+            "max-width-extended": (
+                property: max-width,
+                class: max-w,
+                values: (
+                    "130": 130px,
+                    "140": 140px,
+                    "145": 145px,
+                    "150": 150px,
+                    "170": 170px,
+                    "210": 210px,
+                    "240": 240px,
+                    "280": 280px,
+                    "300": 300px,
+                    "320": 320px,
+                    "340": 340px,
+                    "520": 520px,
+                    "xs": 320px,
+                    "sm": 384px,
+                    "md": 448px,
+                    "lg": 512px,
+                    "400": 400px,
+                    "480": 480px,
+                    "600": 600px,
+
+                    // Percentage scale
+                    "25": 25%,
+                    "50": 50%,
+                    "75": 75%,
+                    "80": 80%,
+                    "full": 100%,
+
+                    // Keyword scale
+                    "screen": 100vw,
+                    "min": min-content,
+                    "max": max-content,
+                    "fit": fit-content,
+                ),
+            ),
+
+        // ── Min-Height ───────────────────────────
+        "min-height-extended": (
+                property: min-height,
+                class: min-h,
+                responsive: true,
+                values: (
+                    "200": 200px,
+                    "280": 280px,
+                    "320": 320px,
+                    "400": 400px,
+                    "420": 420px,
+                    "430": 430px,
+                    "550": 550px,
+
+                    // Percentage scale
+                    "25": 25%,
+                    "50": 50%,
+                    "75": 75%,
+                    "full": 100%,
+
+                    // Keyword scale
+                    "screen": 100vh,
+                ),
+            ),
+
+        // ── Min-Width ────────────────────────────
+        "min-width-extended": (
+                property: min-width,
+                class: min-w,
+                responsive: true,
+                values: (
+                    "430": 430px,
+                    "480": 480px,
+                    "600": 600px,
+                    "720": 720px,
+                    "800": 800px,
+                    "960": 960px,
+                    "1100": 1100px,
+
+                    // Percentage scale
+                    "25": 25%,
+                    "50": 50%,
+                    "75": 75%,
+                    "full": 100%,
+
+                    // Keyword scale
+                    "min": min-content,
+                    "max": max-content,
+                    "fit": fit-content,
+                ),
+            ),
+
+        // ── Max-Height ───────────────────────────
+        "max-height-extended": (
+                property: max-height,
+                class: max-h,
+                values: (
+                    "200": 200px,
+                    "280": 280px,
+                    "320": 320px,
+                    "400": 400px,
+                    "480": 480px,
+                    "600": 600px,
+
+                    // Percentage scale
+                    "25": 25%,
+                    "50": 50%,
+                    "75": 75%,
+                    "full": 100%,
+
+                    // Keyword scale
+                    "screen": 100vh,
+                    "min": min-content,
+                    "max": max-content,
+                    "fit": fit-content,
+                ),
+            ),
+
+        // ── Overflow Responsive ──────────────────
+        "overflow-responsive": (
+                property: overflow,
+                class: overflow,
+                responsive: true,
+                values: (
+                    "auto": auto,
+                    "hidden": hidden,
+                    "scroll": scroll,
+                    "visible": visible,
+                ),
+            ),
+
+        "overflow-y-responsive": (
+                property: overflow-y,
+                class: overflow-y,
+                responsive: true,
+                values: (
+                    "auto": auto,
+                    "hidden": hidden,
+                    "scroll": scroll,
+                    "visible": visible,
+                ),
+            ),
+    )
+);

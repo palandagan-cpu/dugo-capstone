@@ -1,0 +1,46 @@
+// DUGO Custom Soft Badge Component
+// Creates a pastel, semi-transparent background badge with matching high-contrast text color
+// Modeled after the vibrant, consistent toast-soft design in _toasts.scss
+
+.badge-soft {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: $border-radius-pill;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  
+  &.badge-soft-success {
+    background-color: rgba($success, 0.12) !important;
+    color: $success !important;
+    border-color: rgba($success, 0.18) !important;
+  }
+  
+  &.badge-soft-danger {
+    background-color: rgba($danger, 0.12) !important;
+    color: $danger !important;
+    border-color: rgba($danger, 0.18) !important;
+  }
+  
+  &.badge-soft-warning {
+    background-color: rgba($warning, 0.15) !important;
+    color: $warning !important;
+    border-color: rgba($warning, 0.18) !important;
+  }
+  
+  &.badge-soft-info {
+    background-color: rgba(#0ea5e9, 0.12) !important;
+    color: #0ea5e9 !important;
+    border-color: rgba(#0ea5e9, 0.18) !important;
+  }
+  
+  &.badge-soft-secondary {
+    background-color: rgba($secondary, 0.12) !important;
+    color: $secondary !important;
+    border-color: rgba($secondary, 0.18) !important;
+  }
+}

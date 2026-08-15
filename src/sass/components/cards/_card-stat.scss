@@ -1,0 +1,52 @@
+// DUGO Stat Card Component
+// Stat metrics card container, flex sizing, and customized inner icon circles
+
+.card-stat {
+  display: flex;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background: $white;
+  border-radius: $border-radius-lg;
+  border: 1px solid #eaeaea;
+  box-shadow: $box-shadow-sm;
+  height: 100%;
+  
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba($primary, 0.08);
+    color: $primary;
+    font-size: 1.1rem;
+    margin-right: 1rem;
+    flex-shrink: 0;
+    
+    &.stat-icon-secondary {
+      background-color: rgba(#6c757d, 0.08);
+      color: #6c757d;
+    }
+  }
+  
+  .stat-content {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .stat-label {
+    font-size: 0.75rem;
+    color: #6b7280;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    line-height: 1.2;
+  }
+  
+  .stat-value {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: $body-color;
+    line-height: 1.2;
+  }
+}

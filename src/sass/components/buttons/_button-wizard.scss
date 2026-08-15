@@ -1,0 +1,100 @@
+// DUGO Custom Wizard Action Buttons
+// Implements large choice selectors, navigation backs, and large CTA action buttons
+
+.btn-choice {
+  display: block;
+  width: 100%;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: $border-radius-pill;
+  border: 1px solid $dark;
+  color: $dark;
+  background-color: $white;
+  box-shadow: $box-shadow-sm;
+  transition: all 0.2s ease-in-out;
+
+  &:hover,
+  &:focus {
+    background-color: $dark;
+    color: $white;
+    border-color: $dark;
+  }
+
+  &.btn-choice-danger {
+    color: $danger;
+    border-color: $danger;
+
+    &:hover,
+    &:focus {
+      background-color: $danger;
+      color: $white;
+    }
+  }
+
+  &.btn-choice-success {
+    color: $success;
+    border-color: $success;
+
+    &:hover,
+    &:focus {
+      background-color: $success;
+      color: $white;
+    }
+  }
+}
+
+.btn-back-subtle {
+  background-color: rgba($danger, 0.1);
+  color: $danger;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  border-radius: $border-radius-pill;
+  display: inline-flex;
+  align-items: center;
+  border: none;
+  transition: all 0.2s ease-in-out;
+
+  i {
+    font-size: 0.8rem;
+    margin-right: 0.5rem;
+  }
+
+  &:hover,
+  &:focus {
+    background-color: rgba($danger, 0.2);
+    color: shade-color($danger, 15%);
+  }
+}
+
+.btn-wizard-lg {
+  padding: 1rem 3rem;
+  font-weight: 600;
+  border-radius: $border-radius-pill;
+  font-size: 1.125rem;
+  transition: all 0.2s ease-in-out;
+
+  &.btn-danger {
+    background-color: $danger;
+    color: $white;
+    border: none;
+    box-shadow: $box-shadow-sm;
+
+    &:hover,
+    &:focus {
+      background-color: shade-color($danger, 15%);
+    }
+  }
+
+  &.btn-light {
+    background-color: $white;
+    color: $body-color;
+    border: 1px solid #dee2e6;
+
+    &:hover,
+    &:focus {
+      background-color: #f8f9fa;
+    }
+  }
+}

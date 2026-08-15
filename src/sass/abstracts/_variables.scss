@@ -1,0 +1,71 @@
+// Custom Variables
+// Based on DUGO DESIGN.md (The Restrained Rule)
+
+// Typography (Warm humanist-geometric)
+$font-family-sans-serif:
+  "Figtree",
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+  "Noto Sans",
+  "Liberation Sans",
+  Arial,
+  sans-serif;
+$font-family-base: $font-family-sans-serif;
+
+// Colors
+$white: #ffffff;
+$black: #000000;
+$dark: #212529;
+$light: #f8f9fa;
+$secondary: #6c757d;
+
+// Primary: Crimson Red (Used for identity, actions, alerts)
+$primary: #e32929;
+$primary-hover: #b81e1e;
+$danger: #e32929; // Also map danger to primary crimson
+$success: #22c55e; // Green for 'OK' status
+$warning: #f59e0b; // Orange for 'LOW' status
+
+// Status color tokens (shared across badges, icons, progress)
+$status-ok-bg: #d1fae5;
+$status-ok-text: #059669;
+$status-low-bg: #fef3c7;
+$status-low-text: #d97706;
+$status-critical-bg: #fee2e2;
+$status-critical-text: #dc2626;
+
+// Motion (Impeccable exponential curves)
+$ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+// Neutral (Warm off-whites and grays)
+$body-bg: #fcfaf9; // Warm off-white
+$body-color: #2b2727; // Soft dark gray for readability
+
+// Components
+$border-radius: 0.5rem;
+$border-radius-sm: 0.25rem;
+$border-radius-lg: 0.75rem;
+$border-radius-pill: 50rem;
+
+$btn-border-radius: $border-radius-lg; // 0.75rem for standard buttons
+$btn-border-radius-sm: $border-radius; // 0.5rem for small buttons (.btn-sm)
+$btn-border-radius-lg: $border-radius-lg;
+
+$input-padding-y: 0.375rem;
+$input-padding-x: 0.75rem;
+$input-border-radius: $border-radius-lg;
+$input-border-color: #e5dfdf;
+$input-focus-border-color: $primary;
+$input-focus-box-shadow: none; // Flat by default, relying on tonal layering
+$input-border-radius: $border-radius-lg; // 0.75rem for standard inputs
+$input-border-radius-sm: $border-radius; // 0.5rem for small inputs (rounded-3 equivalent)
+$input-border-radius-lg: $border-radius-lg;
+
+// Shadows (Flat by default)
+$box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+$box-shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.03);
+$box-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.08);

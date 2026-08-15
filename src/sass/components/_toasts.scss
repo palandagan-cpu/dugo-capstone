@@ -1,0 +1,121 @@
+// DUGO Custom Toasts Component
+// Overrides native Bootstrap toast classes to maintain clean HTML layout files
+// Supports Solid (Default left-border) and Soft (.toast-soft pastel) variations
+
+.toast {
+  border: none;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+  border-radius: 0.75rem;
+  background-color: var(--bs-body-bg);
+
+  .toast-header {
+    border-bottom: none;
+    background-color: transparent;
+    padding: 0.85rem 1rem 0.25rem;
+    display: flex;
+    align-items: center;
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+
+    strong {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--bs-dark);
+    }
+
+    i {
+      font-size: 1rem;
+    }
+
+    .btn-close {
+      margin-left: auto;
+      box-shadow: none;
+      opacity: 0.6;
+      transition: opacity 0.15s ease-in-out;
+      
+      &:hover {
+        opacity: 0.95;
+      }
+    }
+  }
+
+  .toast-body {
+    padding: 0.25rem 1rem 0.85rem;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: var(--bs-secondary);
+  }
+
+  // ==========================================
+  // Solid Variation (Default styling with left border)
+  // ==========================================
+  
+  &.toast-success {
+    border-left: 4px solid var(--bs-success);
+    .toast-header i { color: var(--bs-success); }
+  }
+
+  &.toast-danger {
+    border-left: 4px solid var(--bs-danger);
+    .toast-header i { color: var(--bs-danger); }
+  }
+
+  &.toast-warning {
+    border-left: 4px solid var(--bs-warning);
+    .toast-header i { color: var(--bs-warning); }
+  }
+
+  &.toast-info {
+    border-left: 4px solid var(--bs-info);
+    .toast-header i { color: var(--bs-info); }
+  }
+
+  // ==========================================
+  // Soft Variation (Vibrant pastel backgrounds)
+  // ==========================================
+  
+  &.toast-soft {
+    border-left: none;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.04);
+
+    .toast-body {
+      font-weight: 500;
+    }
+
+    &.toast-success {
+      background-color: rgba(var(--bs-success-rgb), 0.15);
+      .toast-header {
+        strong, i { color: var(--bs-success); }
+        .btn-close { filter: invert(34%) sepia(85%) saturate(394%) hue-rotate(94deg) brightness(95%) contrast(86%); }
+      }
+      .toast-body { color: var(--bs-success); }
+    }
+
+    &.toast-danger {
+      background-color: rgba(var(--bs-danger-rgb), 0.15);
+      .toast-header {
+        strong, i { color: var(--bs-danger); }
+        .btn-close { filter: invert(21%) sepia(87%) saturate(3015%) hue-rotate(341deg) brightness(92%) contrast(92%); }
+      }
+      .toast-body { color: var(--bs-danger); }
+    }
+
+    &.toast-warning {
+      background-color: rgba(var(--bs-warning-rgb), 0.20);
+      .toast-header {
+        strong, i { color: var(--bs-warning); }
+        .btn-close { filter: invert(70%) sepia(50%) saturate(1500%) hue-rotate(15deg) brightness(90%) contrast(90%); }
+      }
+      .toast-body { color: var(--bs-warning); }
+    }
+
+    &.toast-info {
+      background-color: rgba(var(--bs-info-rgb), 0.15);
+      .toast-header {
+        strong, i { color: var(--bs-info); }
+        .btn-close { filter: invert(38%) sepia(90%) saturate(800%) hue-rotate(180deg) brightness(90%) contrast(90%); }
+      }
+      .toast-body { color: var(--bs-info); }
+    }
+  }
+}

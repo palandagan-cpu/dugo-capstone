@@ -1,0 +1,26 @@
+// DUGO Alerts Component
+// Standardized alert styling
+
+.alert {
+  border: none;
+  
+  &.alert-success {
+    background: linear-gradient(310deg, darken($success, 10%) 0%, $success 100%);
+    color: $white;
+  }
+  
+  &.alert-danger {
+    background: linear-gradient(310deg, darken($danger, 10%) 0%, $danger 100%);
+    color: $white;
+  }
+  
+  &.alert-warning {
+    background: linear-gradient(310deg, darken($warning, 10%) 0%, $warning 100%);
+    color: $white;
+  }
+  
+  &.alert-info {
+    background: linear-gradient(310deg, darken(#0dcaf0, 10%) 0%, #0dcaf0 100%);
+    color: $white;
+  }
+}

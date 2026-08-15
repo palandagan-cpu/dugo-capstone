@@ -1,0 +1,15 @@
+// DUGO Progress Component
+// Overrides native Bootstrap progress bar dimensions and default transition properties
+
+.progress {
+  box-shadow: none;
+  background-color: #f3f4f6;
+  
+  .progress-bar {
+    box-shadow: none;
+    transition: width 0.6s ease;
+  }
+}
+
+// Progress Variants
+@import 'progress/progress-dugo';

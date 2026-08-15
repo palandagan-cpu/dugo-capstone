@@ -1,0 +1,66 @@
+// DUGO Event Card Component
+// Styling for blood drive event modules, meta content alignments, and transition dynamics
+
+.card-event {
+  border: 1px solid #eaeaea;
+  border-radius: $border-radius-lg;
+  box-shadow: $box-shadow-sm;
+  padding: 1.25rem;
+  background-color: $white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $box-shadow;
+  }
+  
+  .event-date {
+    color: $primary;
+    font-weight: 700;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    
+    i {
+      margin-right: 0.5rem;
+    }
+  }
+  
+  .event-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: $body-color;
+    margin-bottom: 0.25rem;
+  }
+  
+  .event-organizer {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 1rem;
+  }
+  
+  .event-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .event-meta-item {
+    font-size: 0.75rem;
+    color: #6b7280;
+    display: flex;
+    align-items: center;
+    
+    i {
+      width: 14px;
+      text-align: center;
+      margin-right: 0.5rem;
+    }
+  }
+}
+// 

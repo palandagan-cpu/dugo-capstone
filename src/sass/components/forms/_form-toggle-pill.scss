@@ -1,0 +1,34 @@
+// DUGO Custom Toggle Pill Component
+// Implements a responsive capsule tab switcher used for step forms and role selections
+
+.toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f8f9fa; // matches light background
+  padding: 0.25rem;
+  border-radius: $border-radius-pill;
+  box-shadow: $box-shadow-sm;
+  border: 1px solid #dee2e6;
+  
+  .toggle-pill-btn {
+    border: none;
+    background-color: transparent;
+    color: #6c757d; // text-muted
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: $border-radius-pill;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+    
+    &.active {
+      background-color: $white;
+      color: $dark;
+      box-shadow: $box-shadow-sm;
+    }
+    
+    &:hover:not(.active) {
+      color: $dark;
+    }
+  }
+}

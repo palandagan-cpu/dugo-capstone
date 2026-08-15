@@ -1,0 +1,255 @@
+// DUGO Custom Calendar Event Extensions
+// Integrates domain-specific event chips, custom dot-bullets, list-view contrast, and popover overrides
+
+// Calendar Event Color Variables (oklch based tokens)
+$fc-event-active-bg: oklch(96% 0.01 240) !default;
+$fc-event-active-color: oklch(52% 0.03 240) !default;
+$fc-event-active-border: oklch(90% 0.02 240) !default;
+
+$fc-event-completed-bg: oklch(96% 0.025 145) !default;
+$fc-event-completed-color: oklch(48% 0.13 145) !default;
+$fc-event-completed-border: oklch(90% 0.05 145) !default;
+
+$fc-event-pending-bg: oklch(97% 0.035 75) !default;
+$fc-event-pending-color: oklch(50% 0.13 75) !default;
+$fc-event-pending-border: oklch(91% 0.07 75) !default;
+
+$fc-event-cancelled-bg: oklch(96% 0.02 18) !default;
+$fc-event-cancelled-color: oklch(52% 0.16 18) !default;
+$fc-event-cancelled-border: oklch(90% 0.04 18) !default;
+
+.fc {
+  // Custom Event Chips
+  .fc-event-main {
+    padding: 0.125rem 0.25rem !important;
+    color: inherit !important;
+  }
+
+  .fc-daygrid-event,
+  .fc-daygrid-block-event,
+  .fc-timegrid-event,
+  .fc-v-event,
+  .fc-h-event {
+    border: none !important;
+    border-radius: 0.375rem !important;
+    padding: 0.125rem 0.25rem !important;
+    font-size: 0.725rem !important;
+    font-weight: 700 !important;
+    box-shadow: none !important;
+    margin: 1px 4px !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+    color: #4b5563 !important; // Safe default dark color
+
+    .fc-event-time,
+    .fc-event-title,
+    .fc-event-main,
+    .fc-event-title-container {
+      color: inherit !important;
+    }
+
+    &:hover {
+      transform: translateY(-1px);
+      box-shadow: $box-shadow-sm !important;
+    }
+    
+    // Crimson Red / Brand Active Event Chip
+    &.fc-event-active {
+      background-color: $fc-event-active-bg !important;
+      color: $fc-event-active-color !important;
+      border: 1px solid $fc-event-active-border !important;
+      border-radius: 0.375rem !important;
+    }
+
+    // Success / Completed Event Chip
+    &.fc-event-completed {
+      background-color: $fc-event-completed-bg !important;
+      color: $fc-event-completed-color !important;
+      border: 1px solid $fc-event-completed-border !important;
+      border-radius: 0.375rem !important;
+    }
+
+    // Warning / Pending Event Chip
+    &.fc-event-pending {
+      background-color: $fc-event-pending-bg !important;
+      color: $fc-event-pending-color !important;
+      border: 1px solid $fc-event-pending-border !important;
+      border-radius: 0.375rem !important;
+    }
+
+    // Secondary / Cancelled Event Chip
+    &.fc-event-cancelled {
+      background-color: $fc-event-cancelled-bg !important;
+      color: $fc-event-cancelled-color !important;
+      border: 1px solid $fc-event-cancelled-border !important;
+      border-radius: 0.375rem !important;
+    }
+
+    // Backward compatible mapping for legacy indicators
+    &.fc-event-urgent {
+      @extend .fc-event-active;
+    }
+    &.fc-event-regular {
+      @extend .fc-event-active;
+    }
+    &.fc-event-confirmed {
+      @extend .fc-event-completed;
+    }
+    &.fc-event-warning {
+      @extend .fc-event-pending;
+    }
+  }
+
+  // Popover list when clicking "+ more"
+  .fc-popover {
+    border: none !important;
+    box-shadow: $box-shadow !important;
+    border-radius: $border-radius-lg !important;
+    overflow: hidden;
+
+    .fc-popover-header {
+      background-color: #fafafa !important;
+      border-bottom: 1px solid #eaeaea !important;
+      padding: 0.5rem 0.75rem !important;
+      font-weight: 700;
+      color: $dark;
+    }
+
+    .fc-popover-body {
+      padding: 0.5rem !important;
+    }
+  }
+
+  // Event Dot indicators
+  .fc-daygrid-event-dot {
+    border-color: oklch(52% 0.03 240) !important; // fallback to brand active
+    border-width: 4px !important;
+  }
+
+  // Event Dot indicators matching status
+  .fc-daygrid-event {
+    &.fc-event-active .fc-daygrid-event-dot {
+      border-color: oklch(52% 0.03 240) !important;
+    }
+    &.fc-event-completed .fc-daygrid-event-dot {
+      border-color: oklch(48% 0.13 145) !important;
+    }
+    &.fc-event-pending .fc-daygrid-event-dot {
+      border-color: oklch(50% 0.13 75) !important;
+    }
+    &.fc-event-cancelled .fc-daygrid-event-dot {
+      border-color: oklch(52% 0.16 18) !important;
+    }
+  }
+
+  // List View Overrides (Ensures perfect accessibility contrast on list tabs)
+  .fc-list-day-cushion {
+    background-color: #fafafa !important;
+    padding: 0.75rem 1rem !important;
+  }
+
+  .fc-list-day-text,
+  .fc-list-day-side-text {
+    font-weight: 700 !important;
+    color: $dark !important;
+    text-decoration: none !important;
+  }
+
+  .fc-list-event {
+    &:hover td {
+      background-color: #f9fafb !important;
+    }
+
+    td {
+      border-color: #eaeaea !important;
+    }
+
+    &.fc-event-active .fc-list-event-dot {
+      border-color: oklch(52% 0.03 240) !important;
+    }
+    &.fc-event-completed .fc-list-event-dot {
+      border-color: oklch(48% 0.13 145) !important;
+    }
+    &.fc-event-pending .fc-list-event-dot {
+      border-color: oklch(50% 0.13 75) !important;
+    }
+    &.fc-event-cancelled .fc-list-event-dot {
+      border-color: oklch(52% 0.16 18) !important;
+    }
+  }
+
+  .fc-list-event-title {
+    a {
+      color: $dark !important;
+      font-weight: 700 !important;
+      text-decoration: none !important;
+      
+      &:hover {
+        color: $danger !important;
+      }
+    }
+  }
+
+  .fc-list-event-time {
+    color: #6b7280 !important;
+    font-weight: 600 !important;
+  }
+
+  .fc-list-empty {
+    background-color: $white !important;
+    color: #6b7280 !important;
+    font-weight: 600;
+  }
+}
+
+// Custom Calendar Component Overrides & Extensions
+.fc-calendar-wrap {
+  min-height: 560px;
+  
+  .fc-addEvent-button {
+    display: none;
+  }
+}
+
+.fc-event-summary {
+  background: $fc-event-active-bg !important;
+  border-color: $fc-event-active-border !important;
+  color: $fc-event-active-color !important;
+  font-weight: 700;
+}
+
+.fc-event-pending-review {
+  background: $fc-event-pending-bg !important;
+  border-color: $fc-event-pending-border !important;
+  color: $fc-event-pending-color !important;
+  font-weight: 700;
+}
+
+.fc-event-appointment {
+  background: $fc-event-active-bg !important;
+  border-color: $fc-event-active-border !important;
+  color: $fc-event-active-color !important;
+  max-width: 300px;
+}
+
+// Reusable legend bullet markers matching calendar status colors
+.calendar-legend-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+
+  &.dot-active {
+    background-color: oklch(52% 0.03 240);
+  }
+  &.dot-pending {
+    background-color: oklch(50% 0.13 75);
+  }
+  &.dot-completed {
+    background-color: oklch(48% 0.13 145);
+  }
+  &.dot-cancelled {
+    background-color: oklch(52% 0.16 18);
+  }
+}
+

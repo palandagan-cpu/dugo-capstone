@@ -1,0 +1,26 @@
+// DUGO Gradients Component
+// Standardized gradient backgrounds inspired by template
+
+.bg-gradient-primary {
+  background: linear-gradient(310deg, darken($primary, 10%) 0%, $primary 100%);
+}
+
+.bg-gradient-danger {
+  background: linear-gradient(310deg, darken($danger, 10%) 0%, $danger 100%);
+}
+
+.bg-gradient-success {
+  background: linear-gradient(310deg, darken($success, 10%) 0%, $success 100%);
+}
+
+.bg-gradient-warning {
+  background: linear-gradient(310deg, darken($warning, 10%) 0%, $warning 100%);
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(310deg, #343a40 0%, #111827 100%);
+}
+
+.bg-gradient-light {
+  background: linear-gradient(310deg, #f8f9fa 0%, #e9ecef 100%);
+}

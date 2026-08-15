@@ -1,0 +1,52 @@
+// =========================================================
+// * DUGO Theme Manifest
+// =========================================================
+
+// Abstracts (Variables, Mixins)
+// Abstracts (Variables)
+@import "abstracts/variables";
+
+// Utilities SASS Maps (merges into $utilities map)
+@import "utilities/sizing";
+@import "utilities/text-sizes";
+@import "utilities/z-index";
+
+// Compile the merged utilities via Bootstrap's API
+@import "../../node_modules/bootstrap/scss/utilities/api";
+
+// Base
+@import "base/typography";
+
+// Components (each file self-manages its own variant @imports)
+@import "components/gradients";
+@import "components/icon-shape";
+@import "components/avatars";
+@import "components/tables";
+@import "components/alerts";
+@import "components/toasts";
+@import "components/badge";
+@import "components/buttons";
+@import "components/cards";
+@import "components/forms";
+@import "components/progress";
+@import "components/icons";
+@import "components/timeline";
+@import "components/scanner";
+@import "components/chatbot";
+@import "components/lists";
+@import "components/dropdown";
+@import "components/reports";
+
+// Plugins
+@import "plugins/perfect-scrollbar";
+@import "plugins/sweetalert2";
+@import "plugins/fullcalendar";
+@import "plugins/fullcalendar-extend";
+@import "plugins/multi-step";
+@import "components/datepicker";
+
+// Layouts
+@import "layouts/landing";
+@import "layouts/sidebar";
+@import "layouts/header";
+@import "layouts/dashboard";

@@ -1,0 +1,48 @@
+{
+  "name": "dugo",
+  "version": "1.0.0",
+  "description": "CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure. More information can be found at the [official site](https://codeigniter.com).",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:e2e": "playwright test",
+    "build:sass": "sass src/sass/main.scss public/assets/css/main.css --style=compressed",
+    "watch:sass": "sass --watch src/sass/main.scss public/assets/css/main.css",
+    "build:js": "esbuild src/js/main.js src/js/home.js src/js/auth.js src/js/admin.js src/js/admin-reviews.js src/js/staff.js src/js/donor-booking.js src/js/donor-profile.js src/js/notifications-init.js src/js/plugins/calendar.js src/js/plugins/charts.js src/js/plugins/multistep-form.js --bundle --minify --loader:.woff=file --loader:.woff2=file --asset-names=../fonts/[name]-[hash] --outdir=public/assets/js",
+    "watch:js": "esbuild src/js/main.js src/js/home.js src/js/auth.js src/js/admin.js src/js/admin-reviews.js src/js/staff.js src/js/donor-booking.js src/js/donor-profile.js src/js/notifications-init.js src/js/plugins/calendar.js src/js/plugins/charts.js src/js/plugins/multistep-form.js --bundle --sourcemap --watch --loader:.woff=file --loader:.woff2=file --asset-names=../fonts/[name]-[hash] --outdir=public/assets/js",
+    "build": "npm run build:sass && npm run build:js",
+    "dev": "npm run watch:sass & npm run watch:js",
+    "test:e2e": "npx playwright test",
+    "test:e2e:headed": "npx playwright test --headed",
+    "test:e2e:debug": "npx playwright test --debug"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@floating-ui/dom": "^1.7.6",
+    "@fullcalendar/bootstrap5": "^6.1.20",
+    "@fullcalendar/core": "^6.1.20",
+    "@fullcalendar/daygrid": "^6.1.20",
+    "@fullcalendar/interaction": "^6.1.20",
+    "@fullcalendar/list": "^6.1.20",
+    "@fullcalendar/timegrid": "^6.1.20",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "chart.js": "^4.5.1",
+    "flatpickr": "^4.6.13",
+    "html5-qrcode": "^2.3.8",
+    "qrcode": "^1.5.4",
+    "sweetalert2": "^11.26.25",
+    "tom-select": "^2.6.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "esbuild": "^0.28.0",
+    "sass": "^1.100.0"
+  }
+}

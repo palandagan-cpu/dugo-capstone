@@ -1,0 +1,55 @@
+// DUGO Eligibility Card Component
+// Organizes active eligibility status tags and donor metrics list
+
+.card-eligibility {
+  border: none;
+  border-radius: $border-radius-lg;
+  box-shadow: $box-shadow-sm;
+  padding: 1.5rem;
+  background-color: $white;
+  
+  .eligibility-status-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: $body-color;
+    margin-bottom: 0.5rem;
+  }
+  
+  .eligibility-status-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $success;
+    letter-spacing: -0.02em;
+    margin-bottom: 0;
+  }
+  
+  .eligibility-status-date {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin-bottom: 1rem;
+  }
+  
+  .eligibility-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+  }
+  
+  .eligibility-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f3f4f6;
+    padding-bottom: 0.5rem;
+    
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+      padding-top: 0.25rem;
+    }
+  }
+}
